@@ -3,7 +3,7 @@
 ### How do we define good code?
 - **Performant:** This course is about high performance after all. This is not to say that we want to try and hyper-optimize every line, but that we want to use profiling tools and think about data and cache-friendliness where it matters.
 - **Reliable:** Executable code should consistently fulfill all requirements in a predictable manner.
-- **Readable:** Source code should be written in a manner that is easy to read, understand and comprehend.- **Performant:** Because we are dealing with a game engine, a tool that is often highly optimized for AAA titles, we want to show some level of knowledge of optimization and writing efficient code.
+- **Readable:** Source code should be written in a manner that is easy to read, understand and comprehend.
 - **Maintainable:** Source code should be written in a manner that is consistent, readable, simple in design, and easy to debug. The design of reusable components is encouraged. Requirements are expected to evolve over the life of a product. Thus, a system should be developed in an extensible manner.
 
 ### Variables
