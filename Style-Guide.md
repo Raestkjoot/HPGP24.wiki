@@ -9,7 +9,7 @@
 ### Variables
 - **Case:** `camelCase`
 - Private member variables are prefixed with an underscore. `_example`
-- Floats are always written with at least one decimal number and suffixed with f. `0.0f`
+- Floats are always suffixed with f. `0f` `0.0f`
 
 ### Functions, classes, etc.
 - **Case:** `PascalCase`
