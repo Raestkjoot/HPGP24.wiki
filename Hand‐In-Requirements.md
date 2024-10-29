@@ -25,6 +25,9 @@ like UI and camera)
 
 ### Project Report
 - Should be 10 - 15 pages
+- Broadly speaking, it should cover:
+  - theory taught in the course, and
+  - your process in developing and optimising your project
 - Chapter explaining the design of the game and the most critical systems involved
 - Chapter about what you could further optimize or improve if going further with the project. Reflecting on the project and the optimizations you did along the way
 - You don’t need to explain any of the theory you have learned so far in the project - only insofar as you need to explain a specific design decision. You will be quizzed in the exam on theory
