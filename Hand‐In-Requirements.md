@@ -35,5 +35,5 @@ like UI and camera)
   - You should be able to run the simulation in single threaded → multithreaded mode.
   - You should also be able to run your simulation at different loads and compare and contrast the performance at different load sizes (e.g. 1.000 entities vs 100.000 entities vs 1.000.000 entities being simulated) Compare and analyze
 - Profile and analyze your game running for a while with both single threaded and multithreaded. Capture that data and show it in table
-  - Tool you should use: Profile analyzer
+  - Tool you should use: [Profile analyzer](https://docs.unity3d.com/Packages/com.unity.performance.profile-analyzer@1.2/manual/index.html)
 - Capture images from the profiler and reason about the cost of your systems
