@@ -1,5 +1,6 @@
 # Hand-In Requirements
-[Source](https://learnit.itu.dk/pluginfile.php/398502/mod_resource/content/1/Optimization%20%20Profiling%20Lecture.pptx.pdf)
+[Source](https://learnit.itu.dk/pluginfile.php/398502/mod_resource/content/1/Optimization%20%20Profiling%20Lecture.pptx.pdf),
+[Source](https://learnit.itu.dk/pluginfile.php/402790/mod_resource/content/1/The%20Hand-In%20Practicalities.pdf)
 
 **2 deliverables (handed in together in the online hand-in):**
 ### Unity Project
