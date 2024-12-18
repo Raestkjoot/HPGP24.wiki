@@ -8,4 +8,4 @@ We are making a War Sim (or something)!
 
 ### External Resources
 - [Trello Task Board](https://trello.com/b/UQcIxB6s/hiperfgameprog)
-- Report (Overleaf) - Todo
+- [Report (Overleaf)](https://www.overleaf.com/project/676037d3fbb3388c279b9aa4)
